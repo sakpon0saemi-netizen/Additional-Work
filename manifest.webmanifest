@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Additional Work Control",
+  "short_name": "Additional Work",
+  "description": "Additional Work register: quotation, approval, purchase order, acceptance, invoice and payment for ASH and WL2",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14245a",
+  "theme_color": "#1d3a8f",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
